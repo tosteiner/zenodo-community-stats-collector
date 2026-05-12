@@ -1,4 +1,4 @@
-# Zenodo Copim Community Exporter
+# Zenodo Copim Community Usage Statistics Exporter
 
 Export metadata and usage statistics for records in the Copim Community on Zenodo.
 
