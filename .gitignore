@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Outputs
+*.csv
+*.jsonl
+*.log
+
+# IDE/editor
+.idea/
+.vscode/
+.DS_Store
+
+# Environment
+.env
